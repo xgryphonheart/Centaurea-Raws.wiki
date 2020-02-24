@@ -126,8 +126,8 @@
 ### http://pan.baidu.com/s/1nv53LLR
 &nbsp;
 
-### 29.Touch 1985-1987 BDRip 1080P Hi10p
-### https://nyaa.uk/download/547409.torrent
+### 29.Touch 1985-1987 BDRip 1080P
+### https://pan.baidu.com/s/1gfkbutP
 &nbsp;
 
 ### 30.はじめ人間ギャートルズ（First Human Giatrus）TV1-134FIN DVDRip 640X480
