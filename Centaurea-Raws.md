@@ -134,7 +134,7 @@
 &nbsp;
 
 # 2018
-### 29.Barefoot Gen1-2，1983&1986） BDRip 1436X1076 X265 Main10p
+### 29.Barefoot Gen1-2 1983&1986 BDRip 1436X1076 X265 Main10p
 ### magnet:?xt=urn:btih:4WQDAJOTZCCY3H4T7PVOUOQ45NHPCTBT
 &nbsp;
 
