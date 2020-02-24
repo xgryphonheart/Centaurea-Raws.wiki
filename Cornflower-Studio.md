@@ -126,7 +126,7 @@
 ### http://pan.baidu.com/s/1nv53LLR
 &nbsp;
 
-### 29.Touch 1985-1987 BDRip 1080P
+### 29.Touch TV1-101FIN+EX 1985-1987 BDRip 1080P
 ### https://pan.baidu.com/s/1gfkbutP
 &nbsp;
 
