@@ -1,7 +1,7 @@
 # Centaurea-Raws
 ## Index 
 ### EX-Nyaa  https://nyaa.uk/?f=0&c=0_0&q=%5BCentaurea-Raws%5D (2016-)
-### Nyaa.uk/si  https://nyaa.uk/user/gryphonheart (2017-)
+### Nyaa.uk/Nyaa.si  https://nyaa.uk/user/gryphonheart (2017-)
 &nbsp;
 
 # 2016
