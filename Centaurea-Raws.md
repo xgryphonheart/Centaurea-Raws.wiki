@@ -14,7 +14,7 @@
 ### https://nyaa.uk/download/778704.torrent
 &nbsp;
 
-### 2.Panda kopanda 1972-1973 BDRip 1472X1080 X265 Main10p JPN ENG
+### 2.Panda kopanda 1972-1973 BDRip 1472X1080 X265 Main10p
 ### https://nyaa.uk/download/780222.torrent
 &nbsp;
 
