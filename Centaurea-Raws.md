@@ -53,7 +53,7 @@
 ### magnet:?xt=urn:btih:ZN4AIYTFE2H4BYNIOU7DS7M4F4Z2AHBE  
 &nbsp;
 
-### 10.The Peanuts Movie） BDRip 1920X1036 X265 Main10p 
+### 10.The Peanuts Movie BDRip 1920X1036 X265 Main10p 
 ### https://acg.rip/t/157772
 &nbsp;
 
