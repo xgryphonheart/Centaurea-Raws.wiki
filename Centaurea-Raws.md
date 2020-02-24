@@ -1,4 +1,4 @@
-# Centaurea-Raws (2016-)
+# Centaurea-Raws (2016-nowadays)
 ![](https://i.loli.net/2020/02/24/SoQMeBjn4afKO2m.png)
 
 ## Index 
