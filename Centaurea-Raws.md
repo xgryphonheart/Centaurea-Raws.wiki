@@ -1,4 +1,9 @@
 # Centaurea-Raws
+## Index 
+### EX-Nyaa  https://nyaa.uk/?f=0&c=0_0&q=%5BCentaurea-Raws%5D (2016-)
+### Nyaa.uk/si  https://nyaa.uk/user/gryphonheart (2017-)
+&nbsp;
+
 # 2016
 
 ### 1.Lupin the Third TV Season 1 (1-23) BDRip X265 Main10p
@@ -131,21 +136,51 @@
 ### magnet:?xt=urn:btih:4WQDAJOTZCCY3H4T7PVOUOQ45NHPCTBT
 &nbsp;
 
-### 
-### 
+### 30.Peanuts Collection 1965-1992 X265 Main10p
+### https://weibo.com/ttarticle/p/show?id=2309404474876881666208
 &nbsp;
 
-### 
-### 
+### 31.Genius Party & Genius Party BEYOND UK 2007&2009 BDRip 1080P X265 Main10p
+### magnet:?xt=urn:btih:3Y76PX6N4OWSEOSDVDE2CPQZY263HHEF
 &nbsp;
 
-### 
-### 
-&nbsp;
-### 
-### 
-&nbsp;
-### 
-### 
+### 32.Thunderbolt Fantasy 生死一劍 BDRip 1920X1036 59.94FPS X265 Main10p 
+### magnet:?xt=urn:btih:DXPAFPOGF3YREP4H4W7DAXQRPFVCKVCE
 &nbsp;
 
+### 33.Mister Ajikko 1987-1989) BOX1（TV 01-50）BDRip 1440X1080 X265 Main10p
+### magnet:?xt=urn:btih:AN2FMCMK22XPYQKMHWQ4FJSWE2KK376E
+&nbsp;
+
+### Mister Ajikko 1987-1989) BOX2（TV 51-99FIN）BDRip 1440X1080 X265 Main10p
+### magnet:?xt=urn:btih:5S6O3PES7B34JXAQ6YEQGBBPFEM3ICVX
+&nbsp;
+
+### 34.Robot Carnival 1987 USA BDRip X265 Main10p
+### magnet:?xt=urn:btih:B7SD7DW3LQ4ESINMTGUBD5FC4MSGDQIY
+&nbsp;
+
+### 35.Taku Furukawa Works DVDRip 480P X265 Main10p
+### magnet:?xt=urn:btih:4BSP3WYNZNINJZLAG2PBI7M47SEAL63O
+&nbsp;
+
+# 2019
+
+### 36.YAWARA! 1989-1992（TV1-124FIN+TV-SP+Movie）BDRip 1440X1080 X265 Main10p
+### magnet:?xt=urn:btih:3AAA3E5158C98F94B80FFF9AA4B054D92A5D34EA
+&nbsp;
+
+### 37.Thunderbolt Fantasy 東離劍遊紀２ 1-13FIN BDRip 1080P 59.94FPS X265 Main10p 
+### magnet:?xt=urn:btih:82F628B4E9CB6625B508080AE2ED8603E01D435A
+&nbsp;
+
+### 38.Princess Arete 2001 UK BDRip 1904X1020 X265 Main10p
+### magnet:?xt=urn:btih:2489E21EEF0DA01ED7098E10A985634F0A00ED6A
+&nbsp;
+
+# 2020
+### 39.The Pink Panther Collection 1964-1980）X265 Main10p 
+### https://weibo.com/ttarticle/p/show?id=2309404467338371006476
+&nbsp;
+
+# つづく
