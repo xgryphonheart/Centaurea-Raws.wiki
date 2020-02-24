@@ -255,7 +255,7 @@
 ### https://sukebei.nyaa.uk/download/2518970.torrent
 &nbsp;
 
-### 59.Vampire Hunter D Bloodlust 2000 BDRip 1920X1036 X265 Main10
+### 59.Vampire Hunter D: Bloodlust 2000 FRE BDRip 1920X1036 X265 Main10
 ### https://nyaa.uk/download/1069837.torrent
 &nbsp;
 
