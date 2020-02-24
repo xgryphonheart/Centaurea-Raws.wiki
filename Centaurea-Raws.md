@@ -181,7 +181,7 @@
 &nbsp;
 
 # 2020
-### 39.The Pink Panther Collection 1964-1980）X265 Main10p 
+### 39.The Pink Panther Collection 1964-1980 X265 Main10p 
 ### https://weibo.com/ttarticle/p/show?id=2309404467338371006476
 &nbsp;
 
