@@ -86,7 +86,7 @@
 &nbsp;
 
 ### 19.Biohazard Degeneration 2008 BDRip 1080P Hi10p
-Biohazard Damnation 2012 BDRip 1080P Hi10p
+### Biohazard Damnation 2012 BDRip 1080P Hi10p
 ### http://pan.baidu.com/s/1mi33Twc
 &nbsp;
 
@@ -141,26 +141,127 @@ Biohazard Damnation 2012 BDRip 1080P Hi10p
 ### http://pan.baidu.com/s/1qYtSr3u
 &nbsp;
 
-### 33. Ranma 1/2 TV1-161Fin BDRip  1280X960 
+### 33. Ranma½ TV1-161Fin BDRip  1280X960 
 ###  https://acg.rip/t/75004
 &nbsp;
 
-###
-###
+### 34.Urusei Yatsura 1981 TV1-218Fin BDRip 1280X960
+### https://www.36dm.com/show-39707f978bfd8aee0f4abbf1a5f8f8617db1ad4e.html
 &nbsp;
 
-###
-###
+### 35.MaisonIkkoku 1986 TV1-96FIN BDRip 1280X960
+### http://www.comicat.org/show-7fac2533eb992016285143de2c60ccb2387e0ce9.html
 &nbsp;
 
-###
-###
+### 36.Uruse Yatsura Movie2 Beautiful Dreamer BDRip 1876X1080 Hi10p 
+### https://www.36dm.com/show-b9917f9c78e371303cd0de24654b1fe00a0adab5.html
 &nbsp;
 
-###
-###
+### 37.MEMORIES 1985 BDRip 1080P Hi10p
+### https://nyaa.uk/download/720319.torrent
 &nbsp;
 
-###
-###
+### 38.Krtkova dobrodruzstvi 1960-2005 DVDRip 480P
+### http://pan.baidu.com/s/1bpulJL9
 &nbsp;
+
+### 39.OVA Vampire Hunter D 1985 USA BDRip 1920X1032 Hi10p  
+### http://pan.baidu.com/s/1eSbiMBK
+&nbsp;
+
+### 40.赤毛のアン(Anne of Green Gables) 1979 TV1-50Fin BDRip 1432X1080 Hi10p
+### http://pan.baidu.com/s/1eRKnMsM
+&nbsp;
+
+### 41.Studio Colorido (MovieX3+SP) 2013-2015 BDRip 1080P X265 Main10p
+### http://pan.baidu.com/s/1o7BQaYe
+&nbsp;
+
+### 42.Ranma½ OVA & Movie BDRip X265 Main10p
+### https://nyaa.uk/download/746645.torrent
+&nbsp;
+
+### 43.手塚治虫作品集-実験アニメーション編 Osamu Tezuka Works-The Experimental Films(1962-1988) BDRip X265 Main10p
+### https://nyaa.uk/download/747885.torrent
+&nbsp;
+
+# 2016
+## Movie
+### 44.Michael Jackson Moonwalker 1988 BDRip 1080P X265 Main10p 
+### http://t.cn/R5vU7Ee（nk68）
+&nbsp;
+
+### 45.Leon The Professional 1994 BDRip X265 1920X800 Main10p
+### http://t.cn/R52w6N5（xak7） 
+&nbsp;
+
+### 46.The Bridge on the River Kwai 1957 BDRip 1920X752 X265 Main10p
+### http://t.cn/R5bMHZY（tmtd） 
+&nbsp;
+
+## Anime
+
+### 47.Venus Wars 1989 BDRip 1888X1020 X265 Main10p
+### https://acg.rip/t/163159
+&nbsp;
+
+### 48.Sherlock Hound 1984 TV 1-26FIN BDRip 1440X1080 X265 Main10p
+### https://nyaa.uk/download/841731.torrent
+&nbsp;
+
+### 49.Otaku no Video 1991 USA BDRip 1516X1080 X265 Main10p
+### https://nyaa.uk/download/843535.torrent
+&nbsp;
+
+### 50.Astro Boy 1980 TV 1-52FIN BDRip 1528X1080 X265 Main10p
+### https://nyaa.uk/download/855121.torrent
+&nbsp;
+
+### 51.Maison Ikkoku Movie & OVA 1988-1991 BDRip X265 Main10p 
+### https://nyaa.uk/download/856632.torrent
+&nbsp;
+
+### 52.Urusei Yatsura OVA 1985-1991 BDRip X265 Main10p
+### https://nyaa.uk/download/859469.torrent
+&nbsp;
+
+### 53.Street Fighter II the Movie unrated 1994 BDRip 1920X1032 X265 Main10p
+### https://nyaa.uk/download/867238.torrent
+&nbsp;
+
+### 54.Lupin the Third TV special 1989-2000 BDRip 1436X1080 X265 Main10p
+### https://nyaa.uk/view/878983
+&nbsp;
+
+# 2017
+
+### 55.Urusei Yatsura Movie 1983-1991 BDRip X265 Main10p
+### https://nyaa.uk/download/928682.torrent
+&nbsp;
+
+# 2018
+
+### 56.Kite uncut，1998 BDRip 1484X1080 X265 Main10p (18X)
+### https://sukebei.nyaa.uk/download/2427875.torrent
+&nbsp;
+
+### 57.日本アニメ（ーター）見本市 BDRip X265 Main10p
+### https://nyaa.uk/download/1014006.torrent
+&nbsp;
+
+### 58.アニメラマ3部作 Animerama (1969-1973) BDRip X265 Main10p (18X)
+###千夜一夜物語 1969 クレオパトラ 1970 哀しみのベラドンナ 1973
+### https://sukebei.nyaa.uk/download/2518970.torrent
+&nbsp;
+
+### 59.Vampire Hunter D Bloodlust 2000 BDRip 1920X1036 X265 Main10
+### https://nyaa.uk/download/1069837.torrent
+&nbsp;
+
+# 2019
+
+### 60.未来少年コナン 1978 Conan the Boy in Future 1.78Ver. 01-26FIN 1880X1080 X265 Main10p
+### https://nyaa.uk/download/1184451.torrent
+&nbsp;
+
+# つづく
