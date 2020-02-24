@@ -4,7 +4,7 @@
 ## Index 
 ### EX-Nyaa  https://nyaa.uk/?f=0&c=0_0&q=%5BCornflower+Studio%5D (2013-，incomplete)
 ### Nyaa.uk/Nyaa.si  https://nyaa.uk/user/gryphonheart (2017-)
-### Sukebei.nyaa.uk/Sukebei.nyaa.si https://sukebei.nyaa.uk/?f=0&c=0_0&q=cornflower+Studio (18x)
+### Sukebei.nyaa.uk/Sukebei.nyaa.si https://sukebei.nyaa.uk/?f=0&c=0_0&q=cornflower+Studio  (18x)
 &nbsp;
 
 # 2007-2015
