@@ -52,105 +52,121 @@
 ### magnet:?xt=urn:btih:ZN4AIYTFE2H4BYNIOU7DS7M4F4Z2AHBE  
 &nbsp;
 
+### 10.The Peanuts Movie） BDRip 1920X1036 X265 Main10p 
+### https://acg.rip/t/157772
+&nbsp;
+
+### 11. Over the Garden Wall 1-10FIN BDRip 1080P X265 Main10p
+### https://acg.rip/t/161379
+&nbsp;
+
+### 12.Hana and Alice 2004 & 2015 BDRip 1080P X265 Main10p
+### https://acg.rip/t/161662
+&nbsp;
+
+### 13.Sherlock Hound the Movie 1984 & 1986 BDRip 1408X1072 X265 Main10p
+### https://acg.rip/t/161496
+&nbsp;
+
   
 # 2017
 
-### 10.The Red Turtle 2016 BDRip 1920X1036 X265 Main10p  
+### 14.The Red Turtle 2016 BDRip 1920X1036 X265 Main10p  
 ### magnet:?xt=urn:btih:3CGNTIKLJLMDZN2AO6VKD7MTFAES257X  
 &nbsp;
 
 
-### 11.Thunderbolt Fantasy 東離劍遊紀 1-13+EX BDRip 1080P 59.94FPS X265 Main10p
+### 15.Thunderbolt Fantasy 東離劍遊紀 1-13+EX BDRip 1080P 59.94FPS X265 Main10p
 ### magnet:?xt=urn:btih:CFIVP2YZXKFVNUXIW54XVNHBA2PLQAJV
 &nbsp;
 
 
-### 12.Metropolis 2001 BDRip 1920X1036 X265 Main10p
+### 16.Metropolis 2001 BDRip 1920X1036 X265 Main10p
 ### magnet:?xt=urn:btih:H45TLZMBRMX2EF3SIUEYMJSN3BL4LT4C
 &nbsp;
 
-### 13.Mahoromatic : Automatic Maiden 2001/2002/2009 S1+S2+SP BDRip 1080P X265 VFR main10p
+### 17.Mahoromatic : Automatic Maiden 2001/2002/2009 S1+S2+SP BDRip 1080P X265 VFR main10p
 ### magnet:?xt=urn:btih:FZU35D44LGPNIBOJMF2WGLMIFWVKZ6QA
 &nbsp;
 
-### 14.Magic Knight Rayearth 1994 USA TV 1-49FIN  BDRip 1440X1080 X265 Main10p
+### 18.Magic Knight Rayearth 1994 USA TV 1-49FIN  BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:BKBF5N2AN2H3AUJJ5K5RRJPTJ2IQUONP
 &nbsp;
 
-### 15.Aim for the Ace! the Movie 1979) BDRip 1896X1036 X265 Main10p
+### 19.Aim for the Ace! the Movie 1979) BDRip 1896X1036 X265 Main10p
 ### magnet:?xt=urn:btih:JKOMUYJF3IKJKA2BQYTUAB5QFZXDJCW6
 &nbsp;
 
-### 16.Space Patrol Luluco 2016）BDRip 1080P X265 Main10p
+### 20.Space Patrol Luluco 2016）BDRip 1080P X265 Main10p
 ### magnet:?xt=urn:btih:L6JNJ6YOAPGLDEUDJQ5KCKMWQTXP3WJJ
 &nbsp;
 
-### 17.The Transformers The Movie 1986）USA BDRip 1456X1080 X265 Main10p
+### 21.The Transformers The Movie 1986）USA BDRip 1456X1080 X265 Main10p
 ### magnet:?xt=urn:btih:QX6VBXUHMGC52GCNWEJB3MFZ2GBUWDYP
 &nbsp;
 
-### 18.The Transformers The Movie 1986）BDRip 1920X1036 X265 Main10p
+### 22.The Transformers The Movie 1986）BDRip 1920X1036 X265 Main10p
 ### magnet:?xt=urn:btih:MVFMJV7RRSC4UQ3WCCMZAYAYFERSONFD
 &nbsp;
 
-### 19.Gauche the Cellist 1982 BDRip 1476X1080 X265 Main10p
+### 23.Gauche the Cellist 1982 BDRip 1476X1080 X265 Main10p
 ### magnet:?xt=urn:btih:L5YUSASB74GQMB4LQYLR6NSKYHUD4ZBA
 &nbsp;
 
-### 20.Adventures of Gamba 1975-1991 BDRip 1440X1080 X265 Main10p
+### 24.Adventures of Gamba 1975-1991 BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:PKB77TNVUBQ5HO367OGC6A5RT5MGQYXN
 &nbsp;
 
-### 21.Arcadia of My Youth 1982 USA BDRip 1080P X265 Main10p
+### 25.Arcadia of My Youth 1982 USA BDRip 1080P X265 Main10p
 ### magnet:?xt=urn:btih:PYCD74SNTG7O33HKNIIJHKBZUJDEPAG4
 &nbsp;
 
-### 22.The Films of Yuri Norstein 1968-1972）BDRip X265 Main10p
+### 26.The Films of Yuri Norstein 1968-1972）BDRip X265 Main10p
 ### magnet:?xt=urn:btih:FQL7ZPTHSKOALRXAQ3TK2FJ3SY7HQD4I
 &nbsp;
 
-### 23.Record of Lodoss War 1990 USA 1-13FIN BDRip 1436X1080 X265 Main10p 
+### 27.Record of Lodoss War 1990 USA 1-13FIN BDRip 1436X1080 X265 Main10p 
 ### magnet:?xt=urn:btih:EKKTK6WMYKTO2SP3KZNN552RUH76KWOL
 &nbsp;
 
-### 24.OVA RIDING BEAN USA 1989 BDRip 1440X1080 X265 Main10p
+### 28.OVA RIDING BEAN USA 1989 BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:47TO66NX4HLEQZINKATDAW2YFQC5UHDS
 &nbsp;
 
-### 25.Slayers OVA & Movie 1995-2001 BDRip X265 Main10p
+### 29.Slayers OVA & Movie 1995-2001 BDRip X265 Main10p
 ### magnet:?xt=urn:btih:E45L6Y2NRGFLWTWSX4O5UJPHFIKQINBA
 &nbsp;
 
-### 26.BRA★BRA FINAL FANTASY BRASS de BRAVO 2017 with Siena Wind Orchestra BDRip X265 1080P Main10p
+### 30.BRA★BRA FINAL FANTASY BRASS de BRAVO 2017 with Siena Wind Orchestra BDRip X265 1080P Main10p
 ### magnet:?xt=urn:btih:MVJG3LZ7PPYTV75JJMEX6ABAQUWNKIK7
 &nbsp;
 
-### 27.Fight! Iczer One 1985-1987 BDRip 1440X1080 X265 Main10p
+### 31.Fight! Iczer One 1985-1987 BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:QPH4UF4TTNLSLHRODJCASTLSOHFC5DCQ
 &nbsp;
 
-### 28.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p
+### 32.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:HKXNLLYUYL4OIXVFKCSBU7SZZWMMJG5D
 &nbsp;
 
 # 2018
-### 29.Barefoot Gen1-2 1983&1986 BDRip 1436X1076 X265 Main10p
+### 33.Barefoot Gen1-2 1983&1986 BDRip 1436X1076 X265 Main10p
 ### magnet:?xt=urn:btih:4WQDAJOTZCCY3H4T7PVOUOQ45NHPCTBT
 &nbsp;
 
-### 30.Peanuts Collection 1965-1992 X265 Main10p
+### 34.Peanuts Collection 1965-1992 X265 Main10p
 ### https://weibo.com/ttarticle/p/show?id=2309404474876881666208
 &nbsp;
 
-### 31.Genius Party & Genius Party BEYOND UK 2007&2009 BDRip 1080P X265 Main10p
+### 35.Genius Party & Genius Party BEYOND UK 2007&2009 BDRip 1080P X265 Main10p
 ### magnet:?xt=urn:btih:3Y76PX6N4OWSEOSDVDE2CPQZY263HHEF
 &nbsp;
 
-### 32.Thunderbolt Fantasy 生死一劍 BDRip 1920X1036 59.94FPS X265 Main10p 
+### 36.Thunderbolt Fantasy 生死一劍 BDRip 1920X1036 59.94FPS X265 Main10p 
 ### magnet:?xt=urn:btih:DXPAFPOGF3YREP4H4W7DAXQRPFVCKVCE
 &nbsp;
 
-### 33.Mister Ajikko 1987-1989) BOX1（TV 01-50）BDRip 1440X1080 X265 Main10p
+### 37.Mister Ajikko 1987-1989) BOX1（TV 01-50）BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:AN2FMCMK22XPYQKMHWQ4FJSWE2KK376E
 &nbsp;
 
@@ -158,30 +174,30 @@
 ### magnet:?xt=urn:btih:5S6O3PES7B34JXAQ6YEQGBBPFEM3ICVX
 &nbsp;
 
-### 34.Robot Carnival 1987 USA BDRip X265 Main10p
+### 38.Robot Carnival 1987 USA BDRip X265 Main10p
 ### magnet:?xt=urn:btih:B7SD7DW3LQ4ESINMTGUBD5FC4MSGDQIY
 &nbsp;
 
-### 35.Taku Furukawa Works DVDRip 480P X265 Main10p
+### 39.Taku Furukawa Works DVDRip 480P X265 Main10p
 ### magnet:?xt=urn:btih:4BSP3WYNZNINJZLAG2PBI7M47SEAL63O
 &nbsp;
 
 # 2019
 
-### 36.YAWARA! 1989-1992（TV1-124FIN+TV-SP+Movie）BDRip 1440X1080 X265 Main10p
+### 40.YAWARA! 1989-1992（TV1-124FIN+TV-SP+Movie）BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:3AAA3E5158C98F94B80FFF9AA4B054D92A5D34EA
 &nbsp;
 
-### 37.Thunderbolt Fantasy 東離劍遊紀２ 1-13FIN BDRip 1080P 59.94FPS X265 Main10p 
+### 41.Thunderbolt Fantasy 東離劍遊紀２ 1-13FIN BDRip 1080P 59.94FPS X265 Main10p 
 ### magnet:?xt=urn:btih:82F628B4E9CB6625B508080AE2ED8603E01D435A
 &nbsp;
 
-### 38.Princess Arete 2001 UK BDRip 1904X1020 X265 Main10p
+### 42.Princess Arete 2001 UK BDRip 1904X1020 X265 Main10p
 ### magnet:?xt=urn:btih:2489E21EEF0DA01ED7098E10A985634F0A00ED6A
 &nbsp;
 
 # 2020
-### 39.The Pink Panther Collection 1964-1980 X265 Main10p 
+### 43.The Pink Panther Collection 1964-1980 X265 Main10p 
 ### https://weibo.com/ttarticle/p/show?id=2309404467338371006476
 &nbsp;
 
