@@ -241,7 +241,7 @@
 
 # 2018
 
-### 56.Kite uncut，1998 BDRip 1484X1080 X265 Main10p (18X)
+### 56.Kite uncut 1998 BDRip 1484X1080 X265 Main10p (18X)
 ### https://sukebei.nyaa.uk/download/2427875.torrent
 &nbsp;
 
