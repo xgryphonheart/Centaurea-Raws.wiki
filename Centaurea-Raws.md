@@ -94,19 +94,19 @@
 ### magnet:?xt=urn:btih:BKBF5N2AN2H3AUJJ5K5RRJPTJ2IQUONP
 &nbsp;
 
-### 19.Aim for the Ace! the Movie 1979) BDRip 1896X1036 X265 Main10p
+### 19.Aim for the Ace! the Movie 1979 BDRip 1896X1036 X265 Main10p
 ### magnet:?xt=urn:btih:JKOMUYJF3IKJKA2BQYTUAB5QFZXDJCW6
 &nbsp;
 
-### 20.Space Patrol Luluco 2016）BDRip 1080P X265 Main10p
+### 20.Space Patrol Luluco 2016 BDRip 1080P X265 Main10p
 ### magnet:?xt=urn:btih:L6JNJ6YOAPGLDEUDJQ5KCKMWQTXP3WJJ
 &nbsp;
 
-### 21.The Transformers The Movie 1986）USA BDRip 1456X1080 X265 Main10p
+### 21.The Transformers The Movie 1986 USA BDRip 1456X1080 X265 Main10p
 ### magnet:?xt=urn:btih:QX6VBXUHMGC52GCNWEJB3MFZ2GBUWDYP
 &nbsp;
 
-### 22.The Transformers The Movie 1986）BDRip 1920X1036 X265 Main10p
+### 22.The Transformers The Movie 1986 BDRip 1920X1036 X265 Main10p
 ### magnet:?xt=urn:btih:MVFMJV7RRSC4UQ3WCCMZAYAYFERSONFD
 &nbsp;
 
