@@ -114,7 +114,7 @@
 ### https://acg.rip/t/36710
 &nbsp;
 
-### 26.Fantasia & Fantasia+EX Disc 2000 DVDRip 480P
+### 26.Fantasia & Fantasia2000 & EX Disc DVDRip 480P
 ### http://pan.baidu.com/s/1nvPM9gl
 &nbsp;
 
