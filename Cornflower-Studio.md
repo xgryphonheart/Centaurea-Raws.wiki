@@ -27,7 +27,7 @@
 ### http://pan.baidu.com/s/1kUGMWwn
 &nbsp;
 
-### 5.ЧеловексКиноаппаратом (The Man With The Movie Camera) 1929 BDRip 1080P
+### 5.Человек с Киноаппаратом 1929 BDRip 1080P
 ### http://pan.baidu.com/s/1c2eAFrM
 &nbsp;
 
