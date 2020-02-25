@@ -19,7 +19,7 @@
 ### http://pan.baidu.com/s/1jGEmvFC 
 &nbsp;
 
-### 3.Oga Kazuo Exhibition Ghibli NoEshokunin 2007 BDRip 1080P
+### 3.Oga Kazuo Exhibition Ghibli No Eshokunin 2007 BDRip 1080P
 ### http://pan.baidu.com/s/1qXYnFKK
 &nbsp;
 
