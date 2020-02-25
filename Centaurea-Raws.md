@@ -122,7 +122,7 @@
 ### magnet:?xt=urn:btih:PYCD74SNTG7O33HKNIIJHKBZUJDEPAG4
 &nbsp;
 
-### 26.The Films of Yuri Norstein 1968-1972）BDRip X265 Main10p
+### 26.The Films of Yuri Norstein 1968-1972 JPN BDRip X265 Main10p
 ### magnet:?xt=urn:btih:FQL7ZPTHSKOALRXAQ3TK2FJ3SY7HQD4I
 &nbsp;
 
