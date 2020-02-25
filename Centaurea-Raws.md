@@ -102,11 +102,11 @@
 ### magnet:?xt=urn:btih:L6JNJ6YOAPGLDEUDJQ5KCKMWQTXP3WJJ
 &nbsp;
 
-### 21.The Transformers The Movie 1986 USA BDRip 1456X1080 X265 Main10p
+### 21.The Transformers The Movie 1986 USA 1.78ver. BDRip 1456X1080 X265 Main10p
 ### magnet:?xt=urn:btih:QX6VBXUHMGC52GCNWEJB3MFZ2GBUWDYP
 &nbsp;
 
-### 22.The Transformers The Movie 1986 BDRip 1920X1036 X265 Main10p
+### 22.The Transformers The Movie 1986 BDRip 1.33ver. 1920X1036 X265 Main10p
 ### magnet:?xt=urn:btih:MVFMJV7RRSC4UQ3WCCMZAYAYFERSONFD
 &nbsp;
 
