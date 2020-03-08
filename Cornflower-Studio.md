@@ -226,7 +226,7 @@
 ### https://nyaa.uk/download/859469.torrent
 &nbsp;
 
-### 53.Street Fighter II the Movie unrated 1994 BDRip 1920X1032 X265 Main10p
+### 53.Street Fighter II the Movie unrated USA 1994 BDRip 1920X1032 X265 Main10p
 ### https://nyaa.uk/download/867238.torrent
 &nbsp;
 
