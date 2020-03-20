@@ -150,7 +150,7 @@
 ### https://www.36dm.com/show-39707f978bfd8aee0f4abbf1a5f8f8617db1ad4e.html
 &nbsp;
 
-### 35.MaisonIkkoku 1986 TV1-96FIN BDRip 1280X960
+### 35.Maison Ikkoku 1986 TV1-96FIN BDRip 1280X960
 ### http://www.comicat.org/show-7fac2533eb992016285143de2c60ccb2387e0ce9.html
 &nbsp;
 
