@@ -203,7 +203,7 @@
 &nbsp;
 
 ### 44.小公女セーラ (Princess Sarah 1985) FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p
-### https://nyaa.si/download/1230756.torrent
+### magnet:?xt=urn:btih:VUPFBCET454IROF5LEWRFUNSINJRY3L5 
 &nbsp;
 
 
