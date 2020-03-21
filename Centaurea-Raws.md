@@ -193,7 +193,7 @@
 ### magnet:?xt=urn:btih:82F628B4E9CB6625B508080AE2ED8603E01D435A
 &nbsp;
 
-### 42.Princess Arete 2001 UK BDRip 1904X1020 X265 Main10p
+### 42.アリーテ姫 (Princess Arete 2001) UK BDRip 1904X1020 X265 Main10p
 ### magnet:?xt=urn:btih:2489E21EEF0DA01ED7098E10A985634F0A00ED6A
 &nbsp;
 
@@ -202,7 +202,7 @@
 ### https://weibo.com/ttarticle/p/show?id=2309404467338371006476
 &nbsp;
 
-### 44.World Masterpiece Theater 11th Princess Sarah 1985 FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p 
+### 44.小公女セーラ (Princess Sarah 1985) FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p
 ### https://nyaa.si/download/1230756.torrent
 &nbsp;
 
