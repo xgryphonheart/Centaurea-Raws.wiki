@@ -156,7 +156,7 @@
 &nbsp;
 
 ### 34.Peanuts Collection 1965-1992 X265 Main10p
-### https://weibo.com/ttarticle/p/show?id=2309404474876881666208
+### magnet:?xt=urn:btih:QRDGOIDOFCDXRYGFLQNO663WQYYRCKZA
 &nbsp;
 
 ### 35.Genius Party & Genius Party BEYOND UK 2007&2009 BDRip 1080P X265 Main10p
@@ -199,7 +199,7 @@
 
 # 2020
 ### 43.The Pink Panther Collection 1964-1980 X265 Main10p 
-### https://weibo.com/ttarticle/p/show?id=2309404467338371006476
+### magnet:?xt=urn:btih:65KJCBRRU3N2WN2IMGUSHBGP7OFZTDLB
 &nbsp;
 
 ### 44.小公女セーラ (Princess Sarah 1985) FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p
