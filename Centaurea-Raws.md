@@ -130,44 +130,40 @@
 ### magnet:?xt=urn:btih:EKKTK6WMYKTO2SP3KZNN552RUH76KWOL
 &nbsp;
 
-### 28.OVA RIDING BEAN USA 1989 BDRip 1440X1080 X265 Main10p
-### magnet:?xt=urn:btih:47TO66NX4HLEQZINKATDAW2YFQC5UHDS
-&nbsp;
-
-### 29.Slayers OVA & Movie 1995-2001 BDRip X265 Main10p
+### 28.Slayers OVA & Movie 1995-2001 BDRip X265 Main10p
 ### magnet:?xt=urn:btih:E45L6Y2NRGFLWTWSX4O5UJPHFIKQINBA
 &nbsp;
 
-### 30.BRA★BRA FINAL FANTASY BRASS de BRAVO 2017 with Siena Wind Orchestra BDRip X265 1080P Main10p
+### 29.BRA★BRA FINAL FANTASY BRASS de BRAVO 2017 with Siena Wind Orchestra BDRip X265 1080P Main10p
 ### magnet:?xt=urn:btih:MVJG3LZ7PPYTV75JJMEX6ABAQUWNKIK7
 &nbsp;
 
-### 31.Fight! Iczer One 1985-1987 BDRip 1440X1080 X265 Main10p
+### 30.Fight! Iczer One 1985-1987 BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:QPH4UF4TTNLSLHRODJCASTLSOHFC5DCQ
 &nbsp;
 
-### 32.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p
+### 31.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:HKXNLLYUYL4OIXVFKCSBU7SZZWMMJG5D
 &nbsp;
 
 # 2018
-### 33.Barefoot Gen1-2 1983&1986 BDRip 1436X1076 X265 Main10p
+### 32.Barefoot Gen1-2 1983&1986 BDRip 1436X1076 X265 Main10p
 ### magnet:?xt=urn:btih:4WQDAJOTZCCY3H4T7PVOUOQ45NHPCTBT
 &nbsp;
 
-### 34.Peanuts Collection 1965-1992 X265 Main10p
+### 33.Peanuts Collection 1965-1992 X265 Main10p
 ### magnet:?xt=urn:btih:QRDGOIDOFCDXRYGFLQNO663WQYYRCKZA
 &nbsp;
 
-### 35.Genius Party & Genius Party BEYOND UK 2007&2009 BDRip 1080P X265 Main10p
+### 34.Genius Party & Genius Party BEYOND UK 2007&2009 BDRip 1080P X265 Main10p
 ### magnet:?xt=urn:btih:3Y76PX6N4OWSEOSDVDE2CPQZY263HHEF
 &nbsp;
 
-### 36.Thunderbolt Fantasy 生死一劍 BDRip 1920X1036 59.94FPS X265 Main10p 
+### 35.Thunderbolt Fantasy 生死一劍 BDRip 1920X1036 59.94FPS X265 Main10p 
 ### magnet:?xt=urn:btih:DXPAFPOGF3YREP4H4W7DAXQRPFVCKVCE
 &nbsp;
 
-### 37.Mister Ajikko 1987-1989 BOX1（TV 01-50）BDRip 1440X1080 X265 Main10p
+### 36.Mister Ajikko 1987-1989 BOX1（TV 01-50）BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:AN2FMCMK22XPYQKMHWQ4FJSWE2KK376E
 &nbsp;
 
@@ -175,38 +171,38 @@
 ### magnet:?xt=urn:btih:5S6O3PES7B34JXAQ6YEQGBBPFEM3ICVX
 &nbsp;
 
-### 38.Robot Carnival 1987 USA BDRip X265 Main10p
+### 37.Robot Carnival 1987 USA BDRip X265 Main10p
 ### magnet:?xt=urn:btih:B7SD7DW3LQ4ESINMTGUBD5FC4MSGDQIY
 &nbsp;
 
-### 39.Taku Furukawa Works DVDRip 480P X265 Main10p
+### 38.Taku Furukawa Works DVDRip 480P X265 Main10p
 ### magnet:?xt=urn:btih:4BSP3WYNZNINJZLAG2PBI7M47SEAL63O
 &nbsp;
 
 # 2019
 
-### 40.YAWARA! 1989-1992（TV1-124FIN+TV-SP+Movie）BDRip 1440X1080 X265 Main10p
+### 39.YAWARA! 1989-1992（TV1-124FIN+TV-SP+Movie）BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:3AAA3E5158C98F94B80FFF9AA4B054D92A5D34EA
 &nbsp;
 
-### 41.Thunderbolt Fantasy 東離劍遊紀２ 1-13FIN BDRip 1080P 59.94FPS X265 Main10p 
+### 40.Thunderbolt Fantasy 東離劍遊紀２ 1-13FIN BDRip 1080P 59.94FPS X265 Main10p 
 ### magnet:?xt=urn:btih:82F628B4E9CB6625B508080AE2ED8603E01D435A
 &nbsp;
 
-### 42.アリーテ姫 (Princess Arete 2001) UK BDRip 1904X1020 X265 Main10p
+### 41.アリーテ姫 (Princess Arete 2001) UK BDRip 1904X1020 X265 Main10p
 ### magnet:?xt=urn:btih:2489E21EEF0DA01ED7098E10A985634F0A00ED6A
 &nbsp;
 
 # 2020
-### 43.The Pink Panther Collection 1964-1980 X265 Main10p 
+### 42.The Pink Panther Collection 1964-1980 X265 Main10p 
 ### magnet:?xt=urn:btih:65KJCBRRU3N2WN2IMGUSHBGP7OFZTDLB
 &nbsp;
 
-### 44.小公女セーラ (Princess Sarah 1985) FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p
+### 43.小公女セーラ (Princess Sarah 1985) FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p
 ### magnet:?xt=urn:btih:VUPFBCET454IROF5LEWRFUNSINJRY3L5 
 &nbsp;
 
-### 45. Riding Bean & Gunsmith Cats OVA 1989 USA BDRip X265 Main10p
+### 44. Riding Bean & Gunsmith Cats OVA 1989 USA BDRip X265 Main10p
 ### magnet:?xt=urn:btih:VDK25FGGQROGNGSRIXC66HIGVQ325G7E
 &nbsp;
 
