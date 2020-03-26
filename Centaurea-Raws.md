@@ -206,7 +206,7 @@
 ### magnet:?xt=urn:btih:VUPFBCET454IROF5LEWRFUNSINJRY3L5 
 &nbsp;
 
-### 45. ライディングビーン ＆ ガンスミスキャッツ (Riding Bean & Gunsmith Cats OVA 1989) USA BDRip X265 Main10p
+### 45. Riding Bean & Gunsmith Cats OVA 1989 USA BDRip X265 Main10p
 ### magnet:?xt=urn:btih:VDK25FGGQROGNGSRIXC66HIGVQ325G7E
 &nbsp;
 
