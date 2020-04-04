@@ -2,50 +2,50 @@
 ![](https://i.loli.net/2020/02/24/SoQMeBjn4afKO2m.png)
 
 ## Index 
-### EX-Nyaa  https://nyaa.uk/?f=0&c=0_0&q=%5BCentaurea-Raws%5D (2016-，incomplete)
-### Nyaa.uk/Nyaa.si  https://nyaa.uk/user/gryphonheart (2017-)
+### EX-Nyaa  https://nyaa.si/?f=0&c=0_0&q=%5BCentaurea-Raws%5D (2016-，incomplete)
+### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
 &nbsp;
 
 # 2016
 
 ### 1.Lupin the Third TV Season 1 (1-23) BDRip X265 Main10p
-### https://nyaa.uk/download/778666.torrent
+### https://nyaa.si/download/778666.torrent
 &nbsp;
 
 ### Lupin the Third TV Season 1 BDRip X265 Main10p (Menu disc4 patch)
-### https://nyaa.uk/download/778704.torrent
+### https://nyaa.si/download/778704.torrent
 &nbsp;
 
 ### 2.Panda kopanda 1972-1973 BDRip 1472X1080 X265 Main10p
-### https://nyaa.uk/download/780222.torrent
+### https://nyaa.si/download/780222.torrent
 &nbsp;
 
 ### 3.Macross - Do You Remember Love 1984 BDRip 1920X1036 X265 Main10p
-### https://nyaa.uk/download/782227.torrent
+### https://nyaa.si/download/782227.torrent
 &nbsp;
 
 ### 4.Distant Worlds Music from Final Fantasy – The Journey of 100 BDRip 1080P
-### https://nyaa.uk/download/788262.torrent
+### https://nyaa.si/download/788262.torrent
 &nbsp;
 
 ### 5.Nobody's Boy Remi 1977 FRE (1-51FIN) BDRip 1440X1080 X265 Main10p Flac(JPN & FRE) Sup(FRE)
-### https://nyaa.uk/download/796533.torrent
+### https://nyaa.si/download/796533.torrent
 &nbsp;
 
 ### Nobody's Boy Remi 1977 FRE (1-51FIN) BDRip 1440X1080 X265 Main10p （JPN Only Ver）
-### https://nyaa.uk/download/796546.torrent
+### https://nyaa.si/download/796546.torrent
 &nbsp;
 
 ### 6.Distant Worlds — Music from Final Fantasy the Celebration & Orchestra Album BDRip 1080P
-### https://nyaa.uk/download/798289.torrent
+### https://nyaa.si/download/798289.torrent
 &nbsp;
 
 ### 7.Saint Tail 1995 TV 1-43FIN BDRip 1440X1080 X265 Main10p
-### https://nyaa.uk/download/805495.torrent
+### https://nyaa.si/download/805495.torrent
 &nbsp;
 
 ### 8.Sakamoto Maaya 20th Anniversary Live Follow ME 2015 BDRip 1080P X264 FlacX2
-### https://nyaa.uk/download/826217.torrent
+### https://nyaa.si/download/826217.torrent
 &nbsp;
 
 
