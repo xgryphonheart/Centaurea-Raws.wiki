@@ -2,9 +2,9 @@
 ![](https://i.loli.net/2020/02/24/HjkbV29BfE3DyPn.png)
 
 ## Index 
-### EX-Nyaa  https://nyaa.uk/?f=0&c=0_0&q=%5BCornflower+Studio%5D (2013-，incomplete)
-### Nyaa.uk/Nyaa.si  https://nyaa.uk/user/gryphonheart (2017-)
-### Sukebei.nyaa.uk/Sukebei.nyaa.si https://sukebei.nyaa.uk/?f=0&c=0_0&q=cornflower+Studio  (18X)
+### EX-Nyaa  https://nyaa.si/?f=0&c=0_0&q=%5BCornflower+Studio%5D (2013-，incomplete)
+### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
+### Sukebei.nyaa.si https://sukebei.nyaa.si/?f=0&c=0_0&q=cornflower+Studio  (18X)
 &nbsp;
 
 # 2007-2015
@@ -107,7 +107,7 @@
 &nbsp;
 
 ### 24.Gungrave 2004 USA BDRip 1080P Hi10p
-### https://nyaa.uk/download/527865.torrent
+### https://nyaa.si/download/527865.torrent
 &nbsp;
 
 ### 25.Miyakawake no Kuufuku BDRip 1080P Hi10p
@@ -159,7 +159,7 @@
 &nbsp;
 
 ### 37.MEMORIES 1985 BDRip 1080P Hi10p
-### https://nyaa.uk/download/720319.torrent
+### https://nyaa.si/download/720319.torrent
 &nbsp;
 
 ### 38.Krtkova dobrodruzstvi 1960-2005 DVDRip 480P
@@ -179,11 +179,11 @@
 &nbsp;
 
 ### 42.Ranma½ OVA & Movie BDRip X265 Main10p
-### https://nyaa.uk/download/746645.torrent
+### https://nyaa.si/download/746645.torrent
 &nbsp;
 
 ### 43.手塚治虫作品集-実験アニメーション編 Osamu Tezuka Works-The Experimental Films(1962-1988) BDRip X265 Main10p
-### https://nyaa.uk/download/747885.torrent
+### https://nyaa.si/download/747885.torrent
 &nbsp;
 
 # 2016
@@ -207,62 +207,62 @@
 &nbsp;
 
 ### 48.Sherlock Hound 1984 TV 1-26FIN BDRip 1440X1080 X265 Main10p
-### https://nyaa.uk/download/841731.torrent
+### https://nyaa.si/download/841731.torrent
 &nbsp;
 
 ### 49.Otaku no Video 1991 USA BDRip 1516X1080 X265 Main10p
-### https://nyaa.uk/download/843535.torrent
+### https://nyaa.si/download/843535.torrent
 &nbsp;
 
 ### 50.Astro Boy 1980 TV 1-52FIN BDRip 1528X1080 X265 Main10p
-### https://nyaa.uk/download/855121.torrent
+### https://nyaa.si/download/855121.torrent
 &nbsp;
 
 ### 51.Maison Ikkoku Movie & OVA 1988-1991 BDRip X265 Main10p 
-### https://nyaa.uk/download/856632.torrent
+### https://nyaa.si/download/856632.torrent
 &nbsp;
 
 ### 52.Urusei Yatsura OVA 1985-1991 BDRip X265 Main10p
-### https://nyaa.uk/download/859469.torrent
+### https://nyaa.si/download/859469.torrent
 &nbsp;
 
 ### 53.Street Fighter II the Movie unrated USA 1994 BDRip 1920X1032 X265 Main10p
-### https://nyaa.uk/download/867238.torrent
+### https://nyaa.si/download/867238.torrent
 &nbsp;
 
 ### 54.Lupin the Third TV special 1989-2000 BDRip 1436X1080 X265 Main10p
-### https://nyaa.uk/view/878983
+### https://nyaa.si/view/878983
 &nbsp;
 
 # 2017
 
 ### 55.Urusei Yatsura Movie 1983-1991 BDRip X265 Main10p
-### https://nyaa.uk/download/928682.torrent
+### https://nyaa.si/download/928682.torrent
 &nbsp;
 
 # 2018
 
 ### 56.Kite uncut 1998 BDRip 1484X1080 X265 Main10p (18X)
-### https://sukebei.nyaa.uk/download/2427875.torrent
+### https://sukebei.nyaa.si/download/2427875.torrent
 &nbsp;
 
 ### 57.日本アニメ（ーター）見本市 BDRip X265 Main10p
-### https://nyaa.uk/download/1014006.torrent
+### https://nyaa.si/download/1014006.torrent
 &nbsp;
 
 ### 58.アニメラマ3部作 Animerama (1969-1973) BDRip X265 Main10p (18X)
 ### 千夜一夜物語 1969 クレオパトラ 1970 哀しみのベラドンナ 1973
-### https://sukebei.nyaa.uk/download/2518970.torrent
+### https://sukebei.nyaa.si/download/2518970.torrent
 &nbsp;
 
 ### 59.Vampire Hunter D: Bloodlust 2000 FRE BDRip 1920X1036 X265 Main10
-### https://nyaa.uk/download/1069837.torrent
+### https://nyaa.si/download/1069837.torrent
 &nbsp;
 
 # 2019
 
 ### 60.未来少年コナン 1978 Conan the Boy in Future 1.78Ver. 01-26FIN 1880X1080 X265 Main10p
-### https://nyaa.uk/download/1184451.torrent
+### https://nyaa.si/download/1184451.torrent
 &nbsp;
 
 # つづく
