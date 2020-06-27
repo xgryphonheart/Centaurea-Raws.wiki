@@ -271,4 +271,9 @@
 ### https://nyaa.si/download/1257944.torrent
 &nbsp;
 
+### 62.わんぱく王子の大蛇退治 (Wanpaku Ouji no Orochi Taiji 1963) BDRip 1920X804 X265 Main10p
+###  https://nyaa.si/download/1258254.torrent
+&nbsp;
+
+
 # つづく
