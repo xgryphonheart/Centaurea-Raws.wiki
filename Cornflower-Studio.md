@@ -265,4 +265,10 @@
 ### https://nyaa.si/download/1184451.torrent
 &nbsp;
 
+# 2020
+
+### 61.東映 白蛇伝 (Hakujaden 1958) BDRip 1480X1080 X265 Main10p
+### https://nyaa.si/download/1257944.torrent
+&nbsp;
+
 # つづく
