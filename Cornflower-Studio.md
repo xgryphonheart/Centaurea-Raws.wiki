@@ -3,7 +3,7 @@
 
 ## Index 
 ### EX-Nyaa  https://nyaa.si/?f=0&c=0_0&q=%5BCornflower+Studio%5D (2013-，incomplete)
-### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
+### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-2020)
 ### Sukebei.nyaa.si https://sukebei.nyaa.si/?f=0&c=0_0&q=cornflower+Studio  (18X)
 &nbsp;
 
