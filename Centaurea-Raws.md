@@ -6,6 +6,10 @@
 ### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
 &nbsp;
 
+### If you need reseed some old releases， leave message to me xgryphonheart@outlook.com 
+### I can read ENG, JPN, FRE, CHT, CHS.
+&nbsp;
+
 # 2016
 
 ### 1.Lupin the Third TV Season 1 (1-23) BDRip X265 Main10p
