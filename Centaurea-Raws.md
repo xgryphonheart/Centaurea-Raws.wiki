@@ -7,7 +7,7 @@
 &nbsp;
 
 ### If you need reseed some old releases， leave messages to me xgryphonheart@outlook.com 
-### I can read ENG, JPN, FRE, CHT, CHS.
+### I can read ENG, JPN, CHT, CHS.
 &nbsp;
 
 # 2016
