@@ -7,6 +7,10 @@
 ### Sukebei.nyaa.si https://sukebei.nyaa.si/?f=0&c=0_0&q=cornflower+Studio  (18X)
 &nbsp;
 
+### If you need reseed some old releases， leave message to me xgryphonheart@outlook.com 
+### I can read ENG, JPN, FRE, CHT, CHS.
+&nbsp;
+
 # 2007-2015
 
 ## Movie/Live Action/WEB-SP
