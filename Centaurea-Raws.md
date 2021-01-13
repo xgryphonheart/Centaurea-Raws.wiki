@@ -6,7 +6,7 @@
 ### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
 &nbsp;
 
-### If you need reseed some old releases， leave message to me xgryphonheart@outlook.com 
+### If you need reseed some old releases， leave messages to me xgryphonheart@outlook.com 
 ### I can read ENG, JPN, FRE, CHT, CHS.
 &nbsp;
 
