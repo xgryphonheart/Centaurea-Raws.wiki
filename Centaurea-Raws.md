@@ -7,6 +7,7 @@
 &nbsp;
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
+### reseed only, other nonsenses no thanks!
 &nbsp;
 
 # 2016
@@ -211,5 +212,8 @@
 
 # 2021
 
+### 45.機動武闘伝Gガンダム 北米版 (Mobile Fighter G Gundam, 1994) TV01-49FIN BDRip 1440X1080 X265 Main10p
+### magnet:?xt=urn:btih:YBV2KPW657L7PPURW5KDQBK7WOE5UIRT
+&nbsp;
 
 # つづく
