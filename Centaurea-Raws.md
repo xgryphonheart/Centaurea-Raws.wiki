@@ -7,7 +7,7 @@
 &nbsp;
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
-### reseed only, other nonsenses no thanks!
+### Reseed only, other nonsenses no thanks!
 &nbsp;
 
 # 2016
