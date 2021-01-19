@@ -8,7 +8,6 @@
 &nbsp;
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
-### I can read ENG, JPN, CHT, CHS.
 &nbsp;
 
 # 2007-2015
