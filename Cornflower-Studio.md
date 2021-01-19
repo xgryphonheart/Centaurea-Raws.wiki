@@ -8,6 +8,7 @@
 &nbsp;
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
+### Reseed only, other nonsenses no thanks!
 &nbsp;
 
 # 2007-2015
