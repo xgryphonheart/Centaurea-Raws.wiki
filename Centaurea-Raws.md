@@ -212,7 +212,7 @@
 
 # 2021
 
-### 45.機動武闘伝Gガンダム 北米版 (Mobile Fighter G Gundam, 1994) TV 01-49FIN BDRip 1440X1080 X265 Main10p
+### 45.機動武闘伝Gガンダム 北米版 (Mobile Fighter G Gundam 1994) TV 01-49FIN BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:YBV2KPW657L7PPURW5KDQBK7WOE5UIRT
 &nbsp;
 
