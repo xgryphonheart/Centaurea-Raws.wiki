@@ -216,4 +216,8 @@
 ### magnet:?xt=urn:btih:YBV2KPW657L7PPURW5KDQBK7WOE5UIRT
 &nbsp;
 
+### 46.Thunderbolt Fantasy 西幽玹歌 BDRip 1080P 59.94FPS X265 Main10p
+### magnet:?xt=urn:btih:Q3FNXA4LXCJWCMHN7ZIVQCOQPDBG6LFX
+&nbsp;
+
 # つづく
