@@ -146,8 +146,8 @@
 ### magnet:?xt=urn:btih:QPH4UF4TTNLSLHRODJCASTLSOHFC5DCQ
 &nbsp;
 
-### 31.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p
-### magnet:?xt=urn:btih:HKXNLLYUYL4OIXVFKCSBU7SZZWMMJG5D
+### 31.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p Rev.
+### magnet:?xt=urn:btih:BDBLQAZKL7IMVMDC35TUEVNVTN5RBHFC
 &nbsp;
 
 # 2018
