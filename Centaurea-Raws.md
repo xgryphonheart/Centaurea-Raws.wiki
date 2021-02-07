@@ -146,7 +146,7 @@
 ### magnet:?xt=urn:btih:QPH4UF4TTNLSLHRODJCASTLSOHFC5DCQ
 &nbsp;
 
-### 31.GoShogun: The Time Étranger 1985 USA BDRip 1440X1080 X265 Main10p Rev.
+### 31.劇場版 戦国魔神ゴーショーグン 時の異邦人 北米版 (GoShogun: The Time Étranger 1985) BDRip 1440X1080 X265 Main10p Rev.
 ### magnet:?xt=urn:btih:BDBLQAZKL7IMVMDC35TUEVNVTN5RBHFC
 &nbsp;
 
