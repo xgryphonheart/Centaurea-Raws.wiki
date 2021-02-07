@@ -220,4 +220,9 @@
 ### magnet:?xt=urn:btih:Q3FNXA4LXCJWCMHN7ZIVQCOQPDBG6LFX
 &nbsp;
 
+
+### 47.伝説巨神イデオン 北米版 (Space Runaway Ideon 1980&1982) TV01-39FIN+MovieX2) BDRip 1440X1080 X265 Main10p
+### magnet:?xt=urn:btih:SD66TOSAV2IJSW4N3BBCF4KV3KKNSR6W
+&nbsp;
+
 # つづく
