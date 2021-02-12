@@ -7,9 +7,6 @@
 ### Sukebei.nyaa.si https://sukebei.nyaa.si/?f=0&c=0_0&q=cornflower+Studio  (18X)
 &nbsp;
 
-### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
-### Reseed only, other nonsenses no thanks!
-&nbsp;
 
 # 2007-2015
 
