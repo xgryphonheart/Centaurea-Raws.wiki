@@ -9,7 +9,7 @@
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
 ### Reseed only, other nonsenses no thanks!
-
+### 01-39 = do not reseed!
 
 # 2007-2015
 
