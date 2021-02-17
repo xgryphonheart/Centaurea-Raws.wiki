@@ -9,7 +9,7 @@
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
 ### Reseed only, other nonsenses no thanks!
-### P.S. 01-39 = do not reseed!
+### P.S. 01-39 = too old to reseed!
 &nbsp;
 
 # 2007-2015
