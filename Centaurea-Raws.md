@@ -225,4 +225,10 @@
 ### magnet:?xt=urn:btih:SD66TOSAV2IJSW4N3BBCF4KV3KKNSR6W
 &nbsp;
 
+
+### 48.ルパン三世 ルパンVS複製人間 (Lupin the Third The Secret of Mamo 1978)BDRip 1080P X265 Main10p
+### magnet:?xt=urn:btih:PBZCMPXWSDPZZCI2SH6OWTK4D2WQ57FN
+&nbsp;
+
+
 # つづく
