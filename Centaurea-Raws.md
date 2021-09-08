@@ -4,7 +4,11 @@
 ## Index 
 ### EX-Nyaa  https://nyaa.si/?f=0&c=0_0&q=%5BCentaurea-Raws%5D (2016-，incomplete)
 ### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
+### ACG.Rip (ASIA-CHN) https://acg.rip/team/107 (2016-)
+### bangumi.moe (ASIA-CHN) https://bangumi.moe/tag/56e239362165b9ba0c4837c6 (2020-，incomplete) 
 &nbsp;
+
+
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
 ### Reseed only, other nonsenses no thanks!
