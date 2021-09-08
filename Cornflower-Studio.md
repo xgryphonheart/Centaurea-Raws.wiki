@@ -3,8 +3,10 @@
 
 ## Index 
 ### EX-Nyaa  https://nyaa.si/?f=0&c=0_0&q=%5BCornflower+Studio%5D (2013-，incomplete)
-### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-2020)
-### Sukebei.nyaa.si https://sukebei.nyaa.si/?f=0&c=0_0&q=cornflower+Studio  (18X)
+### Nyaa.si  https://nyaa.si/user/gryphonheart (2017-)
+### Sukebei.nyaa.si https://sukebei.nyaa.si/?f=0&c=0_0&q=cornflower+Studio  (18X Only)
+### ACG.Rip(ASIA-CHN) https://acg.rip/team/133 (2016-)
+### Bangumi.moe(ASIA-CHN) https://bangumi.moe/tag/573aeb032165b9ba0c4855fd (2020-)
 &nbsp;
 
 ### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
