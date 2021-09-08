@@ -1,4 +1,4 @@
-# Cornflower Studio / 矢车菊影音工作室 (2007-？)
+# Cornflower Studio (2007-？)
 ![](https://i.loli.net/2020/02/24/HjkbV29BfE3DyPn.png)
 
 ## Index 
