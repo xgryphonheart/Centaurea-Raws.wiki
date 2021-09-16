@@ -289,7 +289,7 @@
 
 # 2021
 
-### 64.ふしぎの海のナディア FRA ( Nadia The Secret of Blue Water 1990-1991) TV01-39FIN BDRip 1440X1080 X265 Main10p
+### 64.ふしぎの海のナディア FRA (Nadia The Secret of Blue Water 1990-1991) TV01-39FIN BDRip 1440X1080 X265 Main10p
 ### https://nyaa.si/download/1433558.torrent
 &nbsp;
 
