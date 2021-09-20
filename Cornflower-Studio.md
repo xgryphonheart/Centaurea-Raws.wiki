@@ -210,86 +210,80 @@
 
 ## Anime
 
-### 47.Venus Wars 1989 BDRip 1888X1020 X265 Main10p
-### https://acg.rip/t/163159
-&nbsp;
 
-### 48.Sherlock Hound 1984 TV 1-26FIN BDRip 1440X1080 X265 Main10p
+### 47.Sherlock Hound 1984 TV 1-26FIN BDRip 1440X1080 X265 Main10p
 ### https://nyaa.si/download/841731.torrent
 &nbsp;
 
-### 49.Otaku no Video 1991 USA BDRip 1516X1080 X265 Main10p
+### 48.Otaku no Video 1991 USA BDRip 1516X1080 X265 Main10p
 ### https://nyaa.si/download/843535.torrent
 &nbsp;
 
-### 50.Astro Boy 1980 TV 1-52FIN BDRip 1528X1080 X265 Main10p
+### 49.Astro Boy 1980 TV 1-52FIN BDRip 1528X1080 X265 Main10p
 ### https://nyaa.si/download/855121.torrent
 &nbsp;
 
-### 51.Maison Ikkoku Movie & OVA 1988-1991 BDRip X265 Main10p 
+### 50.Maison Ikkoku Movie & OVA 1988-1991 BDRip X265 Main10p 
 ### https://nyaa.si/download/856632.torrent
 &nbsp;
 
-### 52.Urusei Yatsura OVA 1985-1991 BDRip X265 Main10p
+### 51.Urusei Yatsura OVA 1985-1991 BDRip X265 Main10p
 ### https://nyaa.si/download/859469.torrent
 &nbsp;
 
-### 53.Street Fighter II the Movie unrated USA 1994 BDRip 1920X1032 X265 Main10p
-### https://nyaa.si/download/867238.torrent
-&nbsp;
 
-### 54.Lupin the Third TV special 1989-2000 BDRip 1436X1080 X265 Main10p
+### 52.Lupin the Third TV special 1989-2000 BDRip 1436X1080 X265 Main10p
 ### https://nyaa.si/view/878983
 &nbsp;
 
 # 2017
 
-### 55.Urusei Yatsura Movie 1983-1991 BDRip X265 Main10p
+### 53.Urusei Yatsura Movie 1983-1991 BDRip X265 Main10p
 ### https://nyaa.si/download/928682.torrent
 &nbsp;
 
 # 2018
 
-### 56.Kite uncut 1998 BDRip 1484X1080 X265 Main10p (18X)
+### 54.Kite uncut 1998 BDRip 1484X1080 X265 Main10p (18X)
 ### https://sukebei.nyaa.si/download/2427875.torrent
 &nbsp;
 
-### 57.日本アニメ（ーター）見本市 BDRip X265 Main10p
+### 55.日本アニメ（ーター）見本市 BDRip X265 Main10p
 ### https://nyaa.si/download/1014006.torrent
 &nbsp;
 
-### 58.アニメラマ3部作 Animerama (1969-1973) BDRip X265 Main10p (18X)
+### 56.アニメラマ3部作 Animerama (1969-1973) BDRip X265 Main10p (18X)
 ### 千夜一夜物語 1969 クレオパトラ 1970 哀しみのベラドンナ 1973
 ### https://sukebei.nyaa.si/download/2518970.torrent
 &nbsp;
 
-### 59.Vampire Hunter D: Bloodlust 2000 FRE BDRip 1920X1036 X265 Main10
+### 57.Vampire Hunter D: Bloodlust 2000 FRE BDRip 1920X1036 X265 Main10
 ### https://nyaa.si/download/1069837.torrent
 &nbsp;
 
 # 2019
 
-### 60.未来少年コナン 1978 Conan the Boy in Future 1.78Ver. 01-26FIN 1880X1080 X265 Main10p
+### 58.未来少年コナン 1978 Conan the Boy in Future 1.78Ver. 01-26FIN 1880X1080 X265 Main10p
 ### https://nyaa.si/download/1184451.torrent
 &nbsp;
 
 # 2020
 
-### 61.東映 白蛇伝 (Hakujaden 1958) BDRip 1480X1080 X265 Main10p
+### 59.東映 白蛇伝 (Hakujaden 1958) BDRip 1480X1080 X265 Main10p
 ### https://nyaa.si/download/1257944.torrent
 &nbsp;
 
-### 62.わんぱく王子の大蛇退治 (Wanpaku Ouji no Orochi Taiji 1963) BDRip 1920X804 X265 Main10p
+### 60.わんぱく王子の大蛇退治 (Wanpaku Ouji no Orochi Taiji 1963) BDRip 1920X804 X265 Main10p
 ###  https://nyaa.si/download/1258254.torrent
 &nbsp;
 
-### 63.Kihachiro Kawamoto Film Works (1968-1990) DVDRip 480P X265 Main10p
+### 61.Kihachiro Kawamoto Film Works (1968-1990) DVDRip 480P X265 Main10p
 ###  https://nyaa.si/download/1285691.torrent
 &nbsp;
 
 # 2021
 
-### 64.ふしぎの海のナディア FRA (Nadia The Secret of Blue Water 1990-1991) TV01-39FIN BDRip 1440X1080 X265 Main10p
+### 62.ふしぎの海のナディア FRA (Nadia The Secret of Blue Water 1990-1991) TV01-39FIN BDRip 1440X1080 X265 Main10p
 ### https://nyaa.si/download/1433558.torrent
 &nbsp;
 
