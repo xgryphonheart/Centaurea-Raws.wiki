@@ -238,5 +238,9 @@
 ### magnet:?xt=urn:btih:23Y7KZKI2OL3VUVQPQWUX6PHVCRKTA7Q
 &nbsp;
 
+### 50.ストリートファイターII MOVIE US Unrated (Street Fighter II The Animated Movie 1994) BDRip 1920X1036 X265 Main10p REV.
+### magnet:?xt=urn:btih:GQ7YBCF5MYRVBP2Q3X6G5L4I2O3VMPHM
+&nbsp;
+
 
 # つづく
