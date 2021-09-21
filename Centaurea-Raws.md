@@ -197,7 +197,7 @@
 ### magnet:?xt=urn:btih:82F628B4E9CB6625B508080AE2ED8603E01D435A
 &nbsp;
 
-### 41.アリーテ姫 (Princess Arete 2001) UK BDRip 1904X1020 X265 Main10p
+### 41.アリーテ姫 UK (Princess Arete 2001) BDRip 1904X1020 X265 Main10p
 ### magnet:?xt=urn:btih:2489E21EEF0DA01ED7098E10A985634F0A00ED6A
 &nbsp;
 
@@ -210,13 +210,13 @@
 ### magnet:?xt=urn:btih:VUPFBCET454IROF5LEWRFUNSINJRY3L5 
 &nbsp;
 
-### 44. Riding Bean & Gunsmith Cats OVA 1989 USA BDRip X265 Main10p
+### 44. OVA Riding Bean & Gunsmith Cats US 1989 BDRip X265 Main10p
 ### magnet:?xt=urn:btih:VDK25FGGQROGNGSRIXC66HIGVQ325G7E
 &nbsp;
 
 # 2021
 
-### 45.機動武闘伝Gガンダム 北米版 (Mobile Fighter G Gundam 1994) TV 01-49FIN BDRip 1440X1080 X265 Main10p
+### 45.機動武闘伝Gガンダム US (Mobile Fighter G Gundam 1994) TV 01-49FIN BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:YBV2KPW657L7PPURW5KDQBK7WOE5UIRT
 &nbsp;
 
@@ -225,7 +225,7 @@
 &nbsp;
 
 
-### 47.伝説巨神イデオン 北米版 (Space Runaway Ideon 1980&1982) TV01-39FIN+MovieX2 BDRip 1440X1080 X265 Main10p
+### 47.伝説巨神イデオン US (Space Runaway Ideon 1980&1982) TV01-39FIN+MovieX2 BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:SD66TOSAV2IJSW4N3BBCF4KV3KKNSR6W
 &nbsp;
 
