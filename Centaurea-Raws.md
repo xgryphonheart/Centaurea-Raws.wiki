@@ -242,5 +242,9 @@
 ### magnet:?xt=urn:btih:GQ7YBCF5MYRVBP2Q3X6G5L4I2O3VMPHM
 &nbsp;
 
+### 51.ヴイナス戦記 (The Venus Wars 1989) BDRip 1080P X265 Main10p
+### magnet:?xt=urn:btih:3QRMNL4VXJIV6WE46GAPBVRJYUG3CIQP
+&nbsp;
+
 
 # つづく
