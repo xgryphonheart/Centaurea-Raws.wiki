@@ -206,7 +206,7 @@
 ### magnet:?xt=urn:btih:65KJCBRRU3N2WN2IMGUSHBGP7OFZTDLB
 &nbsp;
 
-### 43.小公女セーラ (Princess Sarah 1985) FRE TV 01-46FIN BDRip 1900X1080 X265 Main10p
+### 43.小公女セーラ FRA (Princess Sarah 1985) TV 01-46FIN BDRip 1900X1080 X265 Main10p
 ### magnet:?xt=urn:btih:VUPFBCET454IROF5LEWRFUNSINJRY3L5 
 &nbsp;
 
