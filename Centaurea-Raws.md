@@ -179,7 +179,7 @@
 ### magnet:?xt=urn:btih:5S6O3PES7B34JXAQ6YEQGBBPFEM3ICVX
 &nbsp;
 
-### 37.Robot Carnival 1987 USA BDRip X265 Main10p
+### 37.Robot Carnival US 1987 BDRip X265 Main10p
 ### magnet:?xt=urn:btih:B7SD7DW3LQ4ESINMTGUBD5FC4MSGDQIY
 &nbsp;
 
