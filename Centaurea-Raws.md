@@ -80,7 +80,7 @@
   
 # 2017
 
-### 14.The Red Turtle 2016 BDRip 1920X1036 X265 Main10p  
+### 14.The Red Turtle FRA 2016 BDRip 1920X1036 X265 Main10p  
 ### magnet:?xt=urn:btih:3CGNTIKLJLMDZN2AO6VKD7MTFAES257X  
 &nbsp;
 
@@ -98,7 +98,7 @@
 ### magnet:?xt=urn:btih:FZU35D44LGPNIBOJMF2WGLMIFWVKZ6QA
 &nbsp;
 
-### 18.Magic Knight Rayearth 1994 USA TV 1-49FIN  BDRip 1440X1080 X265 Main10p
+### 18.Magic Knight Rayearth 1994 US TV 1-49FIN  BDRip 1440X1080 X265 Main10p
 ### magnet:?xt=urn:btih:BKBF5N2AN2H3AUJJ5K5RRJPTJ2IQUONP
 &nbsp;
 
@@ -110,11 +110,11 @@
 ### magnet:?xt=urn:btih:L6JNJ6YOAPGLDEUDJQ5KCKMWQTXP3WJJ
 &nbsp;
 
-### 21.The Transformers The Movie 1986 USA 1.78ver. BDRip 1456X1080 X265 Main10p
+### 21.The Transformers The Movie 1986 US 1.78ver. BDRip 1456X1080 X265 Main10p
 ### magnet:?xt=urn:btih:QX6VBXUHMGC52GCNWEJB3MFZ2GBUWDYP
 &nbsp;
 
-### 22.The Transformers The Movie 1986 BDRip 1.33ver. 1920X1036 X265 Main10p
+### 22.The Transformers The Movie 1986 US BDRip 1.33ver. 1920X1036 X265 Main10p
 ### magnet:?xt=urn:btih:MVFMJV7RRSC4UQ3WCCMZAYAYFERSONFD
 &nbsp;
 
@@ -126,7 +126,7 @@
 ### magnet:?xt=urn:btih:PKB77TNVUBQ5HO367OGC6A5RT5MGQYXN
 &nbsp;
 
-### 25.Arcadia of My Youth 1982 USA BDRip 1080P X265 Main10p
+### 25.Arcadia of My Youth 1982 US BDRip 1080P X265 Main10p
 ### magnet:?xt=urn:btih:PYCD74SNTG7O33HKNIIJHKBZUJDEPAG4
 &nbsp;
 
@@ -134,7 +134,7 @@
 ### magnet:?xt=urn:btih:FQL7ZPTHSKOALRXAQ3TK2FJ3SY7HQD4I
 &nbsp;
 
-### 27.Record of Lodoss War 1990 USA 1-13FIN BDRip 1436X1080 X265 Main10p 
+### 27.Record of Lodoss War 1990 US 1-13FIN BDRip 1436X1080 X265 Main10p 
 ### magnet:?xt=urn:btih:EKKTK6WMYKTO2SP3KZNN552RUH76KWOL
 &nbsp;
 
@@ -150,7 +150,7 @@
 ### magnet:?xt=urn:btih:QPH4UF4TTNLSLHRODJCASTLSOHFC5DCQ
 &nbsp;
 
-### 31.劇場版 戦国魔神ゴーショーグン 時の異邦人 北米版 (GoShogun: The Time Étranger 1985) BDRip 1440X1080 X265 Main10p Rev.
+### 31.劇場版 戦国魔神ゴーショーグン 時の異邦人 US (GoShogun: The Time Étranger 1985) BDRip 1440X1080 X265 Main10p Rev.
 ### magnet:?xt=urn:btih:BDBLQAZKL7IMVMDC35TUEVNVTN5RBHFC
 &nbsp;
 
