@@ -1,4 +1,4 @@
-# Centaurea-Raws (2016-?)
+# Centaurea-Raws (2016-2021)
 ![](https://i.loli.net/2020/02/24/SoQMeBjn4afKO2m.png)
 
 ## Index 
@@ -247,4 +247,4 @@
 &nbsp;
 
 
-# つづく
+# FIN
