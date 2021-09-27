@@ -1,4 +1,4 @@
-# Cornflower Studio (2007-？)
+# Cornflower Studio (2007-2021)
 ![](https://i.loli.net/2020/02/24/HjkbV29BfE3DyPn.png)
 
 ## Index 
@@ -8,11 +8,6 @@
 ### ACG.Rip(ASIA-CHN) https://acg.rip/team/133 (2016-, incomplete)
 ### ACG.Rip(ASIA-CHN) https://acg.rip/page/5?term=矢车菊影音工作室 （2013-, incomplete）
 ### Bangumi.moe(ASIA-CHN) https://bangumi.moe/tag/573aeb032165b9ba0c4855fd (2020-)
-&nbsp;
-
-### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
-### Reseed only, other nonsenses no thanks!
-### P.S. 01-39 = too old to reseed!
 &nbsp;
 
 # 2007-2015
@@ -292,4 +287,4 @@
 &nbsp;
 
 
-# つづく
+# FIN
