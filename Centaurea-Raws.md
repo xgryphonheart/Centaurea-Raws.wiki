@@ -9,11 +9,6 @@
 &nbsp;
 
 
-
-### If you need reseed some old releases， leave messages to xgryphonheart@outlook.com 
-### Reseed only, other nonsenses no thanks!
-&nbsp;
-
 # 2016
 
 ### 1.Lupin the Third TV Season 1 (1-23) BDRip X265 Main10p
