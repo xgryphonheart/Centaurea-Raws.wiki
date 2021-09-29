@@ -241,5 +241,5 @@
 ### magnet:?xt=urn:btih:3QRMNL4VXJIV6WE46GAPBVRJYUG3CIQP
 &nbsp;
 
-
 # FIN & Farewell
+![OIP-C.jpg](https://i.loli.net/2021/09/29/Kx6b3Dme9QyYBHP.jpg)
