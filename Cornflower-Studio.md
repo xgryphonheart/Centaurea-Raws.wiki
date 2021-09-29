@@ -288,5 +288,4 @@
 
 
 # FIN & Farewell
-
 ![psc.jpg](https://i.loli.net/2021/09/29/uJ2U9XWqbiHaBLE.jpg)
